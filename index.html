@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>catálogo de Maquiagem</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+</head>
+<body>
+    
+<div class="container">
+  <h2>Catálogo de Maquiagem</h2>
+
+  <img src="catalogo.png" alt="Catálogo Produtos" id="status">
+ 
+  <select id="produto">
+    <option value="">Selecione um produto</option>
+    <option value="base">Base</option>
+    <option value="batom">Batom</option>
+    <option value="rimel">Rímel</option>
+    <option value="blush">Blush</option>
+    <option value="corretivo">Corretivo</option>
+    <option value="po">Pó Compacto</option>
+    <option value="delineador">Delineador</option>
+    <option value="iluminador">Iluminador</option>
+  </select>
+
+  <button onclick="verProduto()">Ver Produto</button>
+  <button onclick="limpar()">Limpar</button>
+  <br>
+
+  <div class="info">
+    <p id="nome"></p>
+    <p id="descricao"></p>
+    <p id="preco"></p>
+  </div>
+</div>
+
